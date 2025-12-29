@@ -1,0 +1,27 @@
+# .NET
+bin/
+obj/
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Windows App SDK
+AppPackages/
+BundleArtifacts/
+*.msix
+*.appx
+
+# LiteTask Specific
+settings.json
+*.txt
+*.log
+!README.md
+!BUILD.md
+!KNOWLEDGE.md

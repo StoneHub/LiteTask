@@ -1,0 +1,17 @@
+<Application
+    x:Class="LiteTask.App"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <XamlControlsResources xmlns="using:Microsoft.UI.Xaml.Controls" />
+            </ResourceDictionary.MergedDictionaries>
+
+            <!-- App-wide styles -->
+            <SolidColorBrush x:Key="GhostHighlightBrush" Color="#FFFFEB3B"/>
+            <SolidColorBrush x:Key="CriticalHighlightBrush" Color="#FFFF5252"/>
+            <SolidColorBrush x:Key="UserProcessBrush" Color="#FF4CAF50"/>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>
